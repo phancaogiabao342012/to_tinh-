@@ -1,0 +1,68 @@
+body {
+	background-color: #ffeef4;
+	text-align: center;
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding-top: 60px;
+	overflow: hidden;
+	height: 100vh;
+}
+
+h1 {
+	color: #c82356;
+}
+
+.tim {
+	position: relative;
+	width: 100px;
+	height: 100px;
+	background-color: #ff69b4;
+	transform: rotate(-45deg);
+	margin: 70px auto 50px;
+}
+
+.tim::before,
+.tim::after {
+	content: "";
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background-color: #ff69b4;
+	border-radius: 50%;
+}
+
+.tim::before {
+	top: -50px;
+	left: 0;
+}
+
+.tim::after {
+	top: 0;
+	left: 50px;
+}
+
+.nut-bam {
+	display: flex;
+	justify-content: center;
+	gap: 16px;
+}
+
+button {
+	padding: 10px 24px;
+	font-size: 16px;
+	border: none;
+	border-radius: 999px;
+	cursor: pointer;
+	user-select: none;
+}
+
+#yes {
+	background-color: #c82356;
+	color: white;
+}
+
+#no {
+	background-color: #fff2d6;
+	color: #d97706;
+	transition: transform 0.2s ease;
+}
